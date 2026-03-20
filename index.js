@@ -63,3 +63,9 @@ async function startChat() {
 //startChat
 startChat();
 
+
+//step 5 : Memory rakhenge abHumlog
+
+//history array
+const history = [];
+
